@@ -320,7 +320,7 @@ namespace Lazarus
 
             if (cachedDoors != null && currentBehaviourStateIndex != 1)
             {
-                float bashRangeSq = 7f;
+                float bashRangeSq = 4.5f;
                 for (int i = 0; i < cachedDoors.Length; i++)
                 {
                     DoorLock door = cachedDoors[i];
